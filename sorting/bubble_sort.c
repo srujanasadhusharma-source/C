@@ -1,7 +1,14 @@
 /**
- * @file
- * @brief [Bubble sort](https://en.wikipedia.org/wiki/Bubble_sort) algorithm
- * implementation
+ * @file bubble_sort.c
+ * @brief Implementation of the Bubble Sort algorithm.
+ *
+ * Bubble Sort repeatedly steps through the list, compares adjacent elements,
+ * and swaps them if they are in the wrong order.
+ * 
+ * Time Complexity:
+ *   Worst: O(n^2)
+ *   Average: O(n^2)
+ *   Best: O(n) when array is already sorted.
  */
 #include <assert.h>
 #include <stdbool.h>
@@ -93,3 +100,7 @@ int main(int argc, const char *argv[])
     test();
     return 0;
 }
+// Example usage:
+// int arr[] = {5, 2, 8, 3};
+// bubble_sort(arr, 4);
+
